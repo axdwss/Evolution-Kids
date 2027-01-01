@@ -1,0 +1,1448 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "CARD_ORGANELLE_PILUS"
+msgstr "这根细长的突起像一根小刺。游戏里，它能在相撞时保护细胞。真实世界里，有些细菌还靠菌毛附着在物体表面。\n\n找一找，尖端朝哪个方向？"
+
+msgid "CARD_RUSTICYANIN"
+msgstr "铁也能帮忙供能！有些微生物能从含铁物质的化学变化中获取能量，铁蓝蛋白会参与这个过程。\n\n看看地图，哪里有铁？"
+
+msgid "CARD_NITROGENASE"
+msgstr "空气里有很多氮气，但大多数生物不能直接利用它。固氮酶能帮一些微生物把氮气变成氨。\n\n看一眼代谢面板，这要花多少能量？"
+
+msgid "CARD_CHEMOSYNTHESIZING_PROTEINS"
+msgstr "还记得海底热泉吗？有些微生物能利用硫化氢发生化学变化时释放的能量，制造糖。\n\n看看没有阳光时，游戏里的细胞还能造糖吗？"
+
+msgid "CARD_TOXISOME"
+msgstr "这些蛋白质能帮细胞制造防御用的物质。游戏把这种作用画成能放出的小液滴。\n\n看看细胞制造它们时消耗了哪些材料。"
+
+msgid "CARD_THYLAKOIDS"
+msgstr "想象一下，小小的薄膜也能收集阳光！类囊体能帮助细胞进行光合作用。\n\n对比海面和海底，哪里更适合用光来造糖？"
+
+msgid "CARD_METABOLOSOMES"
+msgstr "细胞里面有些小隔间，能把一起工作的蛋白质放在一处。游戏里这种部件可以利用氧气和糖来提供能量。\n\n如果没有氧气，它还能做同样的工作吗？"
+
+msgid "CARD_HYDROGENASE"
+msgstr "有些微生物不用氧气也能从糖中获得能量。游戏用氢化酶来代表其中一种过程。\n\n找找代谢面板里的糖去了哪里。"
+
+msgid "CARD_HYDROGENOSOME"
+msgstr "有些单细胞生物住在缺氧的地方。它们的产氢体能帮助提供能量，还会产生氢气。\n\n看看它和线粒体需要的材料有什么不同。"
+
+msgid "CARD_NITROPLAST"
+msgstr "有些藻类身体里住过能固氮的小伙伴。漫长的演化让它们紧密合作，形成了能固氮的部件。\n\n看看细胞能不能自己补充氨。"
+
+msgid "CARD_THERMOSYNTHASE"
+msgstr "游戏设想有一种部件，能利用温度变化获得能量。这是科学设想，科学家还没有证实这种游戏里的机制。\n\n观察周围的温度有什么变化。"
+
+msgid "CARD_CHEMOPLAST"
+msgstr "游戏里，这个部件能利用硫化氢的化学能来造糖，不需要阳光。\n\n和叶绿体比一比，它们获得能量的方式有什么不同？"
+
+msgid "CARD_FLAGELLUM"
+msgstr "你发现了细胞的小推进器！它叫鞭毛，能帮助一些微生物在水里游动。游得快，也可能用掉更多能量。\n\n试一试，你能游得比刚才更快吗？再看看绿色能量条。"
+
+msgid "CARD_VACUOLE"
+msgstr "液泡像细胞里的小水袋，可以存放水和其他物质。在游戏里，它能增加储存空间。\n\n装上一个液泡，看看葡萄糖能存多少。"
+
+msgid "CARD_MITOCHONDRION"
+msgstr "线粒体能帮助细胞利用氧气，把食物中的一部分能量转到 ATP 里，供细胞活动时使用。\n\n查看右边的能量表，氧气不够时会怎样？"
+
+msgid "CARD_TOXIN_VACUOLE"
+msgstr "有些细胞能把特殊物质存在小袋子里。游戏中，这样的袋子能储存用来自卫的毒素。\n\n比较普通液泡和它各自能装什么。"
+
+msgid "CARD_BINDING_AGENT"
+msgstr "细胞表面的一些蛋白质能帮助细胞相互连接。游戏里，聚合器让同类细胞组成一群。\n\n观察它们连在一起后怎么转弯。"
+
+msgid "CARD_CHLOROPLAST"
+msgstr "叶绿体里有能吸收光的色素。许多植物和藻类靠它，利用光、水和二氧化碳制造糖，还会释放氧气。\n\n在地图上找一个阳光充足的家。"
+
+msgid "CARD_CYTOPLASM"
+msgstr "细胞里有像果冻一样的物质，许多化学反应就在里面发生。游戏里，每加一格细胞质，就能多一些储存空间。\n\n比较加一格前后，细胞能存多少糖。"
+
+msgid "CARD_NUCLEUS"
+msgstr "细胞核里保存着细胞的大部分遗传信息。它们会影响细胞怎样生长和工作。细菌没有细胞核，也能生活。\n\n看看加上细胞核后，解锁了哪些部件？"
+
+msgid "CARD_CHEMORECEPTOR"
+msgstr "细胞没有鼻子，却可以察觉水里某些物质的变化。这要靠化学感受器。\n\n把它设成找葡萄糖，看看指路线朝哪边。"
+
+msgid "CARD_SLIME_JET"
+msgstr "有些微生物能分泌黏液。游戏里，喷出黏液时，细胞会被推向相反方向。\n\n猜猜向后喷时会往哪里游？"
+
+msgid "CARD_SIGNALING_AGENT"
+msgstr "有的微生物会释放信号物质，附近的同伴可以感受到。游戏把这些信号简化成了几种指令。\n\n试一试让同伴跟随你。"
+
+msgid "CARD_BIOLUMINESCENT_VACUOLE"
+msgstr "有些海洋生物靠身体里的化学反应发光，这叫生物发光。游戏把发光的功能装进一个小泡里。\n\n看看深海里的光来自哪里。"
+
+msgid "CARD_THERMOPLAST"
+msgstr "这是游戏设想的部件，能利用冷热变化。它和现实中已经发现的叶绿体不同，科学家还在研究类似的可能性。\n\n试着比较冷水和热水里的能量变化。"
+
+msgid "CARD_CILIA"
+msgstr "细胞表面的一排小细丝叫纤毛。它们能一起摆动，帮助细胞转向，像许多小船桨。\n\n放在细胞边上，看看转弯速度怎么变。"
+
+msgid "CARD_LYSOSOME"
+msgstr "溶酶体里有许多叫作酶的小帮手。它们能把一些大块的物质分解，细胞就能重新利用其中的材料。\n\n找找哪种食物更容易消化。"
+
+msgid "CARD_FERROPLAST"
+msgstr "在游戏里，这个部件帮助细胞利用含铁物质中的化学能。真实世界里，确实有微生物能从铁的变化中获得能量。\n\n找找铁和糖在地图上的分布。"
+
+msgid "CARD_MELANOSOME"
+msgstr "黑色素体里能制造和储存黑色素。黑色素可以吸收一部分光，帮助保护细胞。\n\n看看游戏里加上它以后，细胞颜色有什么变化。"
+
+msgid "CARD_ACTOMYOSIN"
+msgstr "细小的蛋白质可以相互滑动，让细胞收缩。你的肌肉也利用了类似的办法。\n\n给身体的一部分加上它，看看游动和转身有什么变化。"
+
+msgid "CARD_ORGANELLE_AXON"
+msgstr "神经细胞有一种长长的突起，叫轴突。它能把信号传到远处，帮助身体的不同部分配合行动。\n\n想一想，手碰到冰块时，消息怎么传出去？"
+
+msgid "CARD_ORGANELLE_MYOFIBRIL"
+msgstr "肌肉细胞里面有许多能缩短的细丝组合，叫肌原纤维。它们一起收缩，就能帮助身体运动。\n\n弯一下手臂，摸摸上臂有什么变化。"
+
+msgid "GUIDE_UNAVAILABLE"
+msgstr "语音助手没能启动。请先打开图鉴，点一张卡片看看。"
+
+msgid "GUIDE_TYPE"
+msgstr "说完检查一下，再点提问"
+
+msgid "GUIDE_OPEN"
+msgstr "F4  显微镜与图鉴     F8  语音提问"
+
+msgid "GUIDE_OBSERVE"
+msgstr "观察"
+
+msgid "GUIDE_ALBUM"
+msgstr "图鉴"
+
+msgid "GUIDE_ASK"
+msgstr "F8 提问"
+
+msgid "GUIDE_CLOSE"
+msgstr "返回"
+
+msgid "GUIDE_READ"
+msgstr "听讲解"
+
+msgid "GUIDE_SAFE"
+msgstr "保护已开"
+
+msgid "GUIDE_NORMAL"
+msgstr "保护已关"
+
+msgid "GUIDE_START_TEST"
+msgstr "记录再游"
+
+msgid "GUIDE_SEND"
+msgstr "提问"
+
+msgid "GUIDE_SCREENSHOT"
+msgstr "附游戏截图"
+
+msgid "GUIDE_NO_SCREENSHOT"
+msgstr "无截图"
+
+msgid "GUIDE_COLONY_EDITOR"
+msgstr "多细胞编辑器"
+
+msgid "GUIDE_GAINED"
+msgstr "新一代有了新部件　"
+
+msgid "GUIDE_GENERATION"
+msgstr "新一代，来比较"
+
+msgid "GUIDE_COMPARE"
+msgstr "一个细胞分裂后，储存的材料会分给两个细胞。看看身边的同伴，再和上次记录的糖和能量比一比。"
+
+msgid "GUIDE_TRY"
+msgstr "想一想，这一代会更容易找到食物吗？"
+
+msgid "GUIDE_EDITOR"
+msgstr "细胞编辑器"
+
+msgid "GUIDE_WATER"
+msgstr "微生物阶段"
+
+msgid "GUIDE_NOTE"
+msgstr "只问游戏和科学问题，不要说姓名、学校和住址。"
+
+msgid "GUIDE_LENS"
+msgstr "显微镜下的小世界"
+
+msgid "GUIDE_EXPERIMENT"
+msgstr "游动会花掉多少能量？\n\n点「记录再游」，朝一个方向游五秒，再按 F4 比一比。细胞也在补充能量，结果和你猜的一样吗？"
+
+msgid "GUIDE_EDITOR_TIP"
+msgstr "选中一个部件，再按 F4 看它的科普卡。试试只多加一根鞭毛，比较速度和能量消耗。"
+
+msgid "GUIDE_WAIT"
+msgstr "等细胞出现在水里，就可以来做观察实验了。"
+
+msgid "GUIDE_STATS"
+msgstr "糖  {0}%      能量  {1}%      生命  {2}%"
+
+msgid "GUIDE_RESULT"
+msgstr "上次记录 → 现在\n葡萄糖　{0}% → {1}%\n能　量　{2}% → {3}%\n\n如果能量没变，看看糖有没有变少。再试一次，这次游进白色糖云。"
+
+msgid "GUIDE_SHIELD_TIP"
+msgstr "保护开启时，细胞能避开大部分伤害。点按钮可以切换。"
+
+msgid "GUIDE_COLLECT"
+msgstr "点一张卡片看它的本领。让自己的细胞长出这个部件，图鉴就会记下这次发现。"
+
+msgid "GUIDE_COUNT"
+msgstr "已经发现  {0} / {1}  种部件"
+
+msgid "GUIDE_FOUND"
+msgstr "已得 · "
+
+msgid "GUIDE_OWNED"
+msgstr "我的发现"
+
+msgid "GUIDE_PREVIEW"
+msgstr "提前认一认"
+
+msgid "GUIDE_LOADING"
+msgstr "正在准备麦克风，等看到「我在听」再说话。"
+
+msgid "GUIDE_THINKING"
+msgstr "正在找线索……"
+
+msgid "LESSON_SPEAK"
+msgstr "听讲解"
+
+msgid "LESSON_SILENT"
+msgstr "停止朗读"
+
+msgid "LESSON_BIRTH_TITLE"
+msgstr "地球是怎样来的？"
+
+msgid "LESSON_BIRTH_TEXT"
+msgstr "约 46 亿年前，太阳周围有许多尘埃和小石块。它们在引力的作用下聚到一起，越变越大。\n\n经过无数次碰撞，炽热的地球慢慢形成了。"
+
+msgid "LESSON_BIRTH_PROMPT"
+msgstr "那时候，地球表面热得能熔化岩石。海洋呢？"
+
+msgid "LESSON_BIRTH_STEP"
+msgstr "00    /    星球诞生"
+
+msgid "LESSON_BIRTH_NEXT"
+msgstr "等地球慢慢冷却"
+
+msgid "LESSON_TOOL_HINT"
+msgstr "F4 观察和收集　·　F8 语音提问"
+
+msgid "TISSUE_HEAD"
+msgstr "头部"
+
+msgid "CARD_TISSUE_HEAD"
+msgstr "头部能把感受外界的器官集中在前面。试着把几块头部组织放在不同的分枝上。多头是想象实验，聪明并不靠数头。"
+
+msgid "TISSUE_EYE"
+msgstr "眼睛"
+
+msgid "CARD_TISSUE_EYE"
+msgstr "眼睛接收光，神经系统处理信号。在游戏里，眼睛让你能发现更远的食物。没有头，也可以把感光组织放在身体两侧。"
+
+msgid "TISSUE_FIN"
+msgstr "鳍"
+
+msgid "CARD_TISSUE_FIN"
+msgstr "鱼用鳍调整方向，保持平衡，有些鳍还能划水。试着在两侧各长一片，看转弯和游速有什么变化。"
+
+msgid "TISSUE_TAIL"
+msgstr "尾鳍"
+
+msgid "CARD_TISSUE_TAIL"
+msgstr "尾巴摆动能把水往后推，水也会把身体往前推。把它放在身体后端，观察游动时的摆动。"
+
+msgid "TISSUE_LEG"
+msgstr "足"
+
+msgid "CARD_TISSUE_LEG"
+msgstr "腿和足把身体撑起来，蹬地就能前进。上岸后试试走路。脚多了也得花能量来带动它们。"
+
+msgid "TISSUE_ARM"
+msgstr "抓握肢"
+
+msgid "CARD_TISSUE_ARM"
+msgstr "手、钳子和爪子都能帮动物够到食物。游戏里，抓握肢可以把远一点的食物拉近。"
+
+msgid "TISSUE_TENTACLE"
+msgstr "触手"
+
+msgid "CARD_TISSUE_TENTACLE"
+msgstr "柔软的触手可以弯曲和卷起。在游戏里它能帮你捞食物。试试没有手，只有触手的身体。"
+
+msgid "TISSUE_GILL"
+msgstr "鳃"
+
+msgid "CARD_TISSUE_GILL"
+msgstr "鳃能从水中吸收溶解的氧。游戏里有鳃的动物在水里恢复体力更快。上岸后这个优势就消失了。"
+
+msgid "ANIMAL_CORE"
+msgstr "躯干"
+
+msgid "ANIMAL_SEA"
+msgstr "海里的新生命"
+
+msgid "ANIMAL_LAND"
+msgstr "上岸探险"
+
+msgid "ANIMAL_EDITOR"
+msgstr "设计下一代"
+
+msgid "ANIMAL_MOVES"
+msgstr "WASD 移动　鼠标转向　空格上浮　Z 下潜　按住 C 点按钮"
+
+msgid "ANIMAL_LAND_MOVES"
+msgstr "WASD 移动　鼠标转向　靠近果实就能吃　按住 C 点按钮"
+
+msgid "ANIMAL_GROWN"
+msgstr "长大啦！按住 C，点右下角的繁殖按钮，改变下一代的身体。"
+
+msgid "ANIMAL_HUNT"
+msgstr "靠近金色小生物和紫色藻团。两种都吃，长得更快。"
+
+msgid "ANIMAL_FRUIT"
+msgstr "找金色和紫色的果实，看看足和触手怎样帮你找食物。"
+
+msgid "ANIMAL_PANEL"
+msgstr "第 {0} 代　　氮 {1:0.#}/{3}　　磷 {2:0.#}/{3}　　体力 {4:0}%　　F4 观察　F8 提问"
+
+msgid "ANIMAL_PICK"
+msgstr "{0}　氮 +1　磷 +0.5"
+
+msgid "ANIMAL_PICK_ALT"
+msgstr "{0}　氮 +0.5　磷 +1"
+
+msgid "ANIMAL_TINY"
+msgstr "小浮游动物"
+
+msgid "ANIMAL_ALGA"
+msgstr "藻团"
+
+msgid "ANIMAL_BERRY"
+msgstr "果实"
+
+msgid "ANIMAL_FOOD"
+msgstr "食物　{0:0} 米"
+
+msgid "ANIMAL_BRAIN"
+msgstr "你的动物有了更多神经组织！可以继续在水里生活，或长出足，试着上岸。"
+
+msgid "ANIMAL_AWAKEN"
+msgstr "你的动物进入了智慧阶段！它可以留在海里继续繁殖，也可以上岸试试用工具。"
+
+msgid "ANIMAL_HELP"
+msgstr "在「结构」选部件，再按「帮我放」。想自己选位置？点一下身体表面。按「向左转」或「向右转」可以看另一侧。\n\n「看全身」能找回身体。「外观」能换外皮、看动作。变化点数用完了？下一代再试。"
+
+msgid "ANIMAL_SCIENCE"
+msgstr "眼睛、鳃和足是很多细胞合作形成的结构。游戏用一枚图标代表一套变化。现实中，种群会经过许多代才逐渐改变。"
+
+msgid "ANIMAL_STATS"
+msgstr "游速 {0:0.0}　陆地速度 {1:0.0}　够得着 {2:0.0} 米　发现食物 {3:0} 米\n神经组织 {4:0.0} / {5}　　{6}"
+
+msgid "ANIMAL_MILESTONE"
+msgstr "这一代的变化"
+
+msgid "ANIMAL_COMPARE"
+msgstr "游速 {0:0.0} → {1:0.0}　陆地速度 {2:0.0} → {3:0.0}　够得着 {4:0.0} → {5:0.0} 米"
+
+msgid "ANIMAL_BODY_TITLE"
+msgstr "身体预览　·　F4 看说明　F8 语音提问"
+
+msgid "ANIMAL_NUTRIENTS"
+msgstr "食物能补充体力，还能提供长身体需要的氮和磷。金色含氮较多，紫色含磷较多。两条进度都满了，就可以繁殖。"
+
+msgid "ANIMAL_TOOLS"
+msgstr "身体部件　·　F4 看图鉴"
+
+msgid "ANIMAL_MUSCLE"
+msgstr "肌肉"
+
+msgid "ANIMAL_NERVE"
+msgstr "神经"
+
+msgid "GROW_BANNER"
+msgstr "身体 {0}/{1} 个细胞　·　{2}"
+
+msgid "GROW_TITLE"
+msgstr "我能长成什么？"
+
+msgid "GROW_STAGE"
+msgstr "多细胞生物"
+
+msgid "GROW_LIVE"
+msgstr "水里的身体长到了 {0} 个细胞，目标 {1} 个"
+
+msgid "GROW_DRAFT"
+msgstr "先设计身体，再回水里长到 15 个细胞。"
+
+msgid "GROW_ANIMAL"
+msgstr "动物"
+
+msgid "GROW_PLANT"
+msgstr "植物"
+
+msgid "GROW_PLANT_GOAL"
+msgstr "长成水草，用光制造糖。"
+
+msgid "GROW_ANIMAL_GOAL"
+msgstr "长成动物，试着用鳍游泳或用足走路。"
+
+msgid "GROW_CHOOSE"
+msgstr "选择进化方向"
+
+msgid "GROW_GREEN"
+msgstr "有叶绿体或类囊体　{0} 个，至少 {1} 个"
+
+msgid "GROW_WALL"
+msgstr "所有细胞都有纤维素细胞壁"
+
+msgid "GROW_TYPES"
+msgstr "身体里用到的细胞　{0}/{1} 种"
+
+msgid "GROW_DONE"
+msgstr "完成　"
+
+msgid "GROW_TODO"
+msgstr "还差　"
+
+msgid "GROW_FIRST"
+msgstr "先找橙色的氨和紫色的磷酸盐，等 DNA 亮起就点它。"
+
+msgid "GROW_ADD_CELLS"
+msgstr "在「结构」里选一种细胞，挨着身体点一下。变化点数用完了，下一代再接着加。"
+
+msgid "GROW_ADD_TYPES"
+msgstr "在「结构」里复制一种细胞，给它起新名字，再把新细胞放到身体上。"
+
+msgid "GROW_ADD_GREEN"
+msgstr "编辑一种细胞，加上类囊体或叶绿体。把这种细胞放到身体上，至少放 3 个。在有阳光的地方找这些部件。"
+
+msgid "GROW_ADD_WALL"
+msgstr "新一代先别用变化点数。编辑细胞，打开「细胞膜」，选纤维素细胞壁。这会改变全身的细胞。"
+
+msgid "GROW_BUD"
+msgstr "打开「繁殖」，把出芽换成团出芽，选择至少 2 个细胞一起出发。"
+
+msgid "GROW_NEIGHBOURS"
+msgstr "让同一种细胞挨在一起，排成小团。相同的邻居越多，加成就越高。"
+
+msgid "GROW_SPECIALIZE"
+msgstr "让每种细胞专心做一件事。比如多放几个线粒体，让一种细胞专门供应能量。"
+
+msgid "GROW_FINISH_PLAN"
+msgstr "点「确认」回水里，收集氨和磷酸盐，长到 15 个细胞。"
+
+msgid "GROW_MODEL"
+msgstr "这是游戏里的简化规则。真实的演化要经过许多代。"
+
+msgid "GROW_NEXT"
+msgstr "下一步　"
+
+msgid "GROW_TOOLS"
+msgstr "F4 动物和植物的条件　·　F8 提问"
+
+msgid "RESIST_OXYGEN_HELP"
+msgstr "抗氧化性　 怎么提高？"
+
+msgid "RESIST_UV_HELP"
+msgstr "紫外线抗性　 怎么提高？"
+
+msgid "RESIST_OK"
+msgstr "现在 {0:0.#}%　这里需要 {1:0.#}%　够啦！"
+
+msgid "RESIST_GAP"
+msgstr "现在 {0:0.#}%　需要 {1:0.#}%　还差 {2:0.#} 分"
+
+msgid "RESIST_UV_WHY"
+msgstr "阳光越强，越要防晒。游戏里从 100% 起算，细胞占的格子越多，防晒就越难。"
+
+msgid "RESIST_OXYGEN_WHY"
+msgstr "氧气能帮忙产能，也可能伤到细胞。有些部件怕氧，会拉低保护力。"
+
+msgid "RESIST_PARTS"
+msgstr "部件合计 {0:+0.#;-0.#;0} 分。短滑块已补 {1:0.#} 分，上限 {2:0.#} 分。"
+
+msgid "RESIST_KEEP"
+msgstr "这里已经够安全了，先省下变化点数吧。"
+
+msgid "RESIST_SLIDE"
+msgstr "点「返回」，试着把滑块调到 {0:0.#}%。调高会多用能量。"
+
+msgid "RESIST_MORE"
+msgstr "滑块拉满后，还要靠部件补 {0:0.#} 分。"
+
+msgid "RESIST_PREVIEW"
+msgstr "1 分对应 1%。点按钮只带路，不花变化点数。"
+
+msgid "RESIST_NUCLEUS"
+msgstr "想用{0}，要先有细胞核。下面的按钮只带路，不花变化点数。"
+
+msgid "RESIST_MELANIN"
+msgstr "黑素体能防晒。到光强 100% 的地区有机会解锁。点按钮只带路，不花点数。"
+
+msgid "RESIST_MULTI"
+msgstr "全身的保护力要算平均。先看看「{0}」，改一次会影响所有同类细胞。"
+
+msgid "RESIST_HABITAT"
+msgstr "还不够时，可以在家园地图上找更合适的地方。"
+
+msgid "RESIST_ADD"
+msgstr "去加 1 个{0}　约 +{1:0.#} 分　›"
+
+msgid "RESIST_REMOVE"
+msgstr "找出 {1} 个{0}　少 1 个约 +{2:0.#} 分　›"
+
+msgid "RESIST_ADD_MULTI"
+msgstr "去找{0}，试着加 1 个　›"
+
+msgid "RESIST_REMOVE_MULTI"
+msgstr "圈出{1}个{0}，试着减 1 个　›"
+
+msgid "RESIST_PLACE"
+msgstr "已选{0}，点细胞边缘的空格放下它。"
+
+msgid "RESIST_RING"
+msgstr "黄圈里是{0}。指向它，按 X 或右键选删除。留意能量！"
+
+msgid "RESIST_UV_SIZE"
+msgstr "阳光越强，越要防晒。防晒从 100 分起，你有 {0} 格，每格要扣 {1:0.#} 分。"
+
+msgid "RESIST_SENSITIVE"
+msgstr "有些部件怕氧。你的 {0} 个{1}合起来会扣 {2:0.#} 分。"
+
+msgid "RESIST_OFFSET"
+msgstr "要先把负分补回 0，抗性才会涨。"
+
+msgid "SLOT_READ"
+msgstr "选择要读取的存档"
+
+msgid "SLOT_WRITE"
+msgstr "选择手动存档位"
+
+msgid "SLOT_CELL"
+msgstr "单细胞"
+
+msgid "SLOT_COLONY"
+msgstr "多细胞"
+
+msgid "SLOT_CELL_EDIT"
+msgstr "单细胞编辑器"
+
+msgid "SLOT_COLONY_EDIT"
+msgstr "多细胞编辑器"
+
+msgid "SLOT_PLANT"
+msgstr "水草"
+
+msgid "SLOT_ANIMAL"
+msgstr "动物"
+
+msgid "SLOT_DRAFT"
+msgstr "动物编辑草稿"
+
+msgid "SLOT_ROW"
+msgstr "存档 {0}　　{1}"
+
+msgid "SLOT_EMPTY"
+msgstr "空档位"
+
+msgid "SLOT_NEW"
+msgstr "　 · 最新"
+
+msgid "SLOT_INFO"
+msgstr "选一个空位就能保存。选已有存档时，会先问你要不要覆盖。"
+
+msgid "SLOT_PICK"
+msgstr "选择要继续的探险。读档会离开当前进度，请先保存。"
+
+msgid "SLOT_ANIMAL_INFO"
+msgstr "保存身体、位置、能量和生长进度。读档时重新生成环境，不保留背包。读档前请保存当前进度。"
+
+msgid "SLOT_DRAFT_INFO"
+msgstr "读档后继续编辑身体。请先结束移动，离开「细胞」页。变化点数和撤销记录会重置。"
+
+msgid "SLOT_PLANT_INFO"
+msgstr "保存这株水草的根、叶、糖、矿物质、光照和繁殖进度。"
+
+msgid "SLOT_PLANT_LOAD"
+msgstr "读档会替换「我的水草」的最近进度。其他手动档位不变。"
+
+msgid "SLOT_UNSAVED"
+msgstr "读取后会离开现在的探险，没保存的进度会丢失。"
+
+msgid "SLOT_OVERWRITE"
+msgstr "覆盖存档 {0} 吗？"
+
+msgid "SLOT_OPEN"
+msgstr "读取存档 {0} 吗？"
+
+msgid "SLOT_WARNING"
+msgstr "这里原来的进度会被替换。想保留它就选「取消」，再选空位。"
+
+msgid "SLOT_CANCEL"
+msgstr "取消"
+
+msgid "SLOT_REPLACE"
+msgstr "确认覆盖"
+
+msgid "SLOT_GO"
+msgstr "读取存档"
+
+msgid "SLOT_CUSTOM"
+msgstr "自己起名保存"
+
+msgid "SLOT_OTHERS"
+msgstr "自动存档和其他存档"
+
+msgid "SLOT_BACK"
+msgstr "返回"
+
+msgid "SLOT_PLANT_MENU"
+msgstr "手动存档和读档"
+
+msgid "SLOT_PAD"
+msgstr "左摇杆选档　A 确定　B 返回　也可以用右摇杆移动指针"
+
+msgid "SLOT_KEYS"
+msgstr "点击档位选择　·　Esc 返回"
+
+msgid "SLOT_OK"
+msgstr "已保存到存档 {0}。"
+
+msgid "SLOT_BROKEN"
+msgstr "这个存档暂时打不开，请检查文件或选择其他存档。"
+
+msgid "SLOT_NONE"
+msgstr "这里还没有存档。选一个有时间的档位吧。"
+
+msgid "SLOT_FAILED"
+msgstr "没有保存成功。请先结束移动或编辑细胞，再检查磁盘空间。"
+
+msgid "SLOT_VERSION"
+msgstr "存档版本不同，请使用保存时的游戏版本打开。"
+
+msgid "SLOT_UP"
+msgstr "▲ 上翻"
+
+msgid "SLOT_DOWN"
+msgstr "▼ 下翻"
+
+msgid "PAD_CURSOR_ANIMAL"
+msgstr "右摇杆指针　A 点击　十字键左右转向　RB 上浮或跳跃　LB 下潜　Y 进化"
+
+msgid "GROW_TOOLS_PAD"
+msgstr "十字键 ↑ 动物和植物的条件　·　F8 提问"
+
+msgid "GROW_READY"
+msgstr "按 F4 选择进化方向"
+
+msgid "GROW_READY_PAD"
+msgstr "按十字键 ↑ 选择进化方向"
+
+msgid "GROW_GAMETE"
+msgstr "放出配子"
+
+msgid "GROW_MATE"
+msgstr "点 DNA 放出配子，寻找同类的配子"
+
+msgid "GROW_EDIT"
+msgstr "点右下角的 DNA，给下一代加细胞"
+
+msgid "GROW_EDIT_PAD"
+msgstr "按十字键 ↑，选「改身体」"
+
+msgid "GROW_SWIM"
+msgstr "找橙色的氨和紫色的磷酸盐，让身体长大"
+
+msgid "GROW_FEED"
+msgstr "继续收集氨和磷酸盐，等右下角的 DNA 亮起"
+
+msgid "GROW_SPORE"
+msgstr "小孢子正在长大，去找橙色和紫色的营养"
+
+msgid "GROW_TOOLTIP"
+msgstr "查看动物和植物的条件，看看下一步该怎么做。"
+
+msgid "GROW_RETURN"
+msgstr "回水里"
+
+msgid "GROW_RETURN_EDIT"
+msgstr "接着编辑"
+
+msgid "GROW_BODY"
+msgstr "改身体"
+
+msgid "GROW_TO_ANIMAL"
+msgstr "长成动物"
+
+msgid "GROW_TO_PLANT"
+msgstr "长成水草"
+
+msgid "GROW_ANIMAL_START"
+msgstr "准备好了！动物阶段是试玩版，建议先保存现在的进度。"
+
+msgid "GROW_PLANT_START"
+msgstr "准备好了！水草会替换上一次的水草记录。返回后还能继续玩这一代。"
+
+msgid "CHECK_MACROSCOPIC_REQUIREMENTS"
+msgstr "动物和植物还差什么？"
+
+msgid "MACROSCOPIC_CONDITION_CELL_COUNT"
+msgstr "设计好的身体　{0}/{1} 个细胞"
+
+msgid "MACROSCOPIC_CONDITION_CELL_TYPE_COUNT"
+msgstr "身体里用到的细胞　{0}/{1} 种"
+
+msgid "MACROSCOPIC_CONDITION_REPRODUCTION_METHOD"
+msgstr "换一种繁殖方法，比如团出芽"
+
+msgid "MACROSCOPIC_CONDITION_SPECIALIZATION"
+msgstr "细胞分工（特化）　{0}% / {1}%"
+
+msgid "MACROSCOPIC_CONDITION_AVERAGE_ADJACENCY"
+msgstr "同种细胞挨在一起的加成　{0}% / {1}%"
+
+msgid "ANIMAL_EDIT_BODY"
+msgstr "回到结构，继续加部件"
+
+msgid "ANIMAL_VIEW_LEFT"
+msgstr "向左转"
+
+msgid "ANIMAL_VIEW_RIGHT"
+msgstr "向右转"
+
+msgid "ANIMAL_FRAME"
+msgstr "看全身"
+
+msgid "ANIMAL_PREVIEW"
+msgstr "在这里换外皮、看动作。想加眼睛或尾巴？回到「结构」选部件，再点「帮我放」。"
+
+msgid "PLANT_TITLE"
+msgstr "浅水里的小水草"
+
+msgid "PLANT_RESUME"
+msgstr "我的水草"
+
+msgid "PLANT_LESSON"
+msgstr "叶子利用光，把水和二氧化碳变成糖，还放出氧气。根吸收矿物质。试试遮光，糖会怎样变？"
+
+msgid "PLANT_KEYS"
+msgstr "F8 提问　·　Esc 返回"
+
+msgid "PLANT_PAD"
+msgstr "左摇杆选择　·　A 确定　·　B 返回　·　F8 提问"
+
+msgid "PLANT_STOCK"
+msgstr "叶 {0} 片　根 {1} 条\n糖 {2}　矿物质 {3}"
+
+msgid "PLANT_FAMILY"
+msgstr "第 {0} 代　祖先有 {1}/{2} 个绿色细胞"
+
+msgid "PLANT_GAIN"
+msgstr "每秒增加 {0} 糖、{1} 矿物质"
+
+msgid "PLANT_LOSS"
+msgstr "每秒消耗 {0} 糖、增加 {1} 矿物质"
+
+msgid "PLANT_LEAF"
+msgstr "长叶　　6 糖 + 3 矿物质"
+
+msgid "PLANT_ROOT"
+msgstr "扎根　　4 糖 + 1 矿物质"
+
+msgid "PLANT_SHADE"
+msgstr "遮住阳光，看看气泡"
+
+msgid "PLANT_SUN"
+msgstr "让阳光照进来"
+
+msgid "PLANT_RUNNER"
+msgstr "伸出匍匐茎　12 糖 + 4 矿物质"
+
+msgid "PLANT_CHILD"
+msgstr "接着养小水草"
+
+msgid "PLANT_BACK"
+msgstr "保存并返回"
+
+msgid "PLANT_DARK"
+msgstr "没有光，叶子不能制造糖了。水草还要呼吸，会用掉一些糖。让阳光照进来吧！"
+
+msgid "PLANT_WAIT"
+msgstr "糖还不够，等叶子在光下多制造一点糖。叶子越多，制造糖越快。"
+
+msgid "PLANT_WAIT_ROOT"
+msgstr "等根再吸收一些矿物质。多扎几条根，就能吸收得更快。"
+
+msgid "PLANT_FULL"
+msgstr "这种部位已经长够了，试试别的按钮吧！"
+
+msgid "PLANT_GOAL"
+msgstr "先长到 4 片叶、3 条根，再伸出匍匐茎。叶子用光制造糖，根吸收矿物质。"
+
+msgid "PLANT_SPREAD"
+msgstr "攒够 12 糖和 4 份矿物质，伸出一条贴着泥沙长的茎。猜猜另一头会长出什么？"
+
+msgid "PLANT_SUCCESS"
+msgstr "新水草长出来了！有些水草可以这样繁殖，不用种子。选「接着养小水草」试试吧。"
+
+msgid "PLANT_SAVE_FAILED"
+msgstr "这次没有存好水草进度，请检查存储空间。"
+
+msgid "ANIMAL_ASSIST"
+msgstr "帮我放"
+
+msgid "ANIMAL_PAIR"
+msgstr "帮我放一对"
+
+msgid "ANIMAL_ADDED"
+msgstr "放好了！再选一个部件试试。放错了就按左下角的撤销箭头。"
+
+msgid "ANIMAL_PLACE"
+msgstr "先选一个部件，再点「帮我放」。也可以自己点身体，决定放在哪里。"
+
+msgid "ANIMAL_END_PREVIEW"
+msgstr "先结束移动或退出预览，再选部件。"
+
+msgid "ANIMAL_SELECTED"
+msgstr "已选{0}。半透明的是建议位置。点上面的「帮我放」，或自己点身体放好。"
+
+msgid "ANIMAL_LOW_MP"
+msgstr "变异点不够了。撤销上一步，或等下一代再试。"
+
+msgid "ANIMAL_DRAFT"
+msgstr "游速 {0:0.0}　陆地 {1:0.0}\n觅食 {2:0.0} 米　神经 {3:0.0}/{4}"
+
+msgid "CONTINUE_TO_PROTOTYPES_PROMPT"
+msgstr "去看看更大的生命吗？"
+
+msgid "CONTINUE_TO_PROTOTYPES"
+msgstr "你已经让不同的细胞一起生活了！接下来，可以把它们组成有立体形状的身体。\n\n[b]后面的阶段还在开发，不能正常保存进度。[/b] 想保留现在的多细胞生物，请先取消，在菜单里存档，再回来继续。"
+
+msgid "BECOME_MACROSCOPIC"
+msgstr "长成大生物（{0}/{1}）"
+
+msgid "BECOME_MACROSCOPIC_MISSING_CONDITIONS"
+msgstr "看看还缺什么"
+
+msgid "MOVE_TO_MACROSCOPIC_TOOLTIP"
+msgstr "让不同细胞组成身体。等细胞数够了，就能开始设计下一代。"
+
+msgid "MOVE_TO_MACROSCOPIC_TOOLTIP_MISSING_REQUIREMENTS"
+msgstr "在编辑器里查看成为大生物的条件。看看还需要多少细胞、几种分工，以及细胞有没有挨在一起。"
+
+msgid "ACTION_AWAKEN"
+msgstr "智慧（{0:F1}/{1:F1}）"
+
+msgid "ACTION_AWAKEN_TOOLTIP"
+msgstr "试着在身体上增加神经组织。这里的数字是游戏里的简化规则，不能用来判断真实动物有多聪明。"
+
+msgid "MOVE_TO_LAND"
+msgstr "试着上岸"
+
+msgid "MOVING_TO_LAND_PROTOTYPE_TITLE"
+msgstr "准备上岸了吗？"
+
+msgid "MOVING_TO_LAND_PROTOTYPE"
+msgstr "上岸以后，鳍和尾巴就没法推水了。试试长出足，走到果实旁边。\n\n这次上岸后不能再回海里。现实中，从水生到陆生要经历很多代变化。"
+
+msgid "MOVING_TO_AWAKENING_PROTOTYPE_TITLE"
+msgstr "让你的动物尝试使用工具吗？"
+
+msgid "MOVING_TO_AWAKENING_PROTOTYPE"
+msgstr "你的动物已经有了许多神经组织。它可以继续在海里游动、觅食和繁殖，也可以上岸试用工具。\n\n进入智慧阶段后，要保留足够的神经组织。"
+
+msgid "MACROSCOPIC_CONDITIONS_ALL_SUCCEEDED"
+msgstr "分工和身体结构都准备好了！回到水里，等细胞长够了，就能点“长成大生物”。"
+
+msgid "MACROSCOPIC_CONDITIONS_INTRO"
+msgstr "想让细胞一起组成更大的身体？看看下面还有哪一项需要调整。"
+
+msgid "MACROSCOPIC_CONDITIONS_TITLE"
+msgstr "怎样长成大生物"
+
+msgid "MACROSCOPIC_CONDITIONS_READY_TITLE"
+msgstr "身体准备好了！"
+
+msgid "MODIFY_TYPE"
+msgstr "编辑这种组织"
+
+msgid "DUPLICATE_TYPE"
+msgstr "复制一份"
+
+msgid "MACROSCOPIC"
+msgstr "宏观生物"
+
+msgid "ANIMAL_ALBUM"
+msgstr "我的动物"
+
+msgid "ANIMAL_ALBUM_NOTE"
+msgstr "每次确认进化，都会留下一份身体记录。选一代重新出发，可以试试不同的长法。地图、背包和食物会重置。"
+
+msgid "ANIMAL_STARTER"
+msgstr "从一条小鱼开始"
+
+msgid "ANIMAL_ENTRY"
+msgstr "第 {0} 代　　{1}"
+
+msgid "ANIMAL_BRANCH"
+msgstr "用这个身体开始探险"
+
+msgid "ANIMAL_VIEW"
+msgstr "第 {0} 代　·　{1}"
+
+msgid "ANIMAL_LOAD_FAILED"
+msgstr "这份记录读不出来，试试另一代。"
+
+msgid "ANIMAL_RECORD_FAILED"
+msgstr "这一次没能收藏身体，请先别退出游戏。"
+
+msgid "TISSUE_LONGTAIL"
+msgstr "长尾"
+
+msgid "CARD_TISSUE_LONGTAIL"
+msgstr "有些蜥蜴用长尾帮身体保持平衡，还有些动物会用尾巴划水。在游戏里长尾能帮你在陆地上转身，也能在水里推动身体。"
+
+msgid "TISSUE_JAW"
+msgstr "颌"
+
+msgid "CARD_TISSUE_JAW"
+msgstr "张开嘴时，上下两部分叫上颌和下颌。颌能帮助许多动物抓住食物。游戏里，长出颌更容易够到食物，还能从食物中多补充一点能量。"
+
+msgid "ANIMAL_EXAMPLE"
+msgstr "想象实验 · 三头六臂"
+
+msgid "ANIMAL_FANTASY"
+msgstr "三头六臂　·　想象中的动物"
+
+msgid "PAD_CELL"
+msgstr "左摇杆游动　右摇杆指针　X 吞噬　LB 加速　按下右摇杆连接　Y 进化"
+
+msgid "PAD_ANIMAL"
+msgstr "左摇杆移动　十字键左右转向　RB 上浮或跳跃　LB 下潜　Y 进化"
+
+msgid "PAD_CURSOR"
+msgstr "左摇杆游动　右摇杆指针　A 点击　X 吞噬　LB 加速　Y 进化"
+
+msgid "PAD_WATER"
+msgstr "十字键左右转向　RB 上浮　LB 下潜"
+
+msgid "PAD_LAND"
+msgstr "靠近果实进食　十字键左右转向　RB 跳跃"
+
+msgid "PAD_GROWN"
+msgstr "长大啦！按 Y 繁殖，试着改变下一代的身体。"
+
+msgid "PAD_PANEL"
+msgstr "第 {0} 代　氮 {1:0.#}/{3}　磷 {2:0.#}/{3}　体力 {4:0}%　十字键↑ 观察　F8 提问"
+
+msgid "PAD_TOOLS"
+msgstr "左摇杆选择　右摇杆指针　A 确定　B 返回　F8 提问"
+
+msgid "PAD_OPEN"
+msgstr "十字键 ↑ 观察和图鉴　·　Y 进化　·　F8 提问"
+
+msgid "PAD_CLICK"
+msgstr "指针"
+
+msgid "PAD_EDITOR"
+msgstr "十字键 ↑↓ 翻页　← 撤销　→ 重做　右摇杆指针　A 点击"
+
+msgid "PAD_MICROBE_STAGE_INITIAL"
+msgstr "[b]找到画面中间的小细胞了吗？[/b]\n\n它的整个身体只有一个细胞。游动、长大，都要用到能量。\n\n按 A 出发。推左摇杆游动，用右摇杆转身。先向四个方向各游几秒。\n\n[b]想一想[/b]　这么小的细胞，没有嘴巴，怎样才能吃到糖呢？"
+
+msgid "PAD_TUTORIAL_MICROBE_STAGE_EDITOR_BUTTON_TUTORIAL"
+msgstr "材料够了！一个细胞就要分成两个了。\n\n按 Y 进入编辑器，看看下一代能有什么变化。"
+
+msgid "PAD_TUTORIAL_MICROBE_EDITOR_DIGESTION_STAT"
+msgstr "食物要分成小块才能利用，这叫[b]消化[/b]。用右摇杆把指针停在消化效率上，看看什么食物容易消化。"
+
+msgid "PAD_TUTORIAL_MICROBE_EDITOR_MODIFY_ORGANELLE"
+msgstr "把指针移到这个部件上，按 X 打开菜单，选[b]修改[/b]，试着改一项功能。"
+
+msgid "PAD_TUTORIAL_MICROBE_EDITOR_REMOVE_ORGANELLE_TEXT"
+msgstr "想回到上一步吗？用指针点[b]撤销[/b]。也可以把指针移到部件上，按 X 打开菜单，选删除。"
+
+msgid "PAD_TUTORIAL_MICROBE_EDITOR_SELECT_ORGANELLE_TEXT"
+msgstr "把指针停在部件上，看看它能做什么。部件越多，长身体需要的材料也越多。再用 A 点[b]重做[/b]，把刚才那一步做回来。"
+
+msgid "PAD_ASK"
+msgstr "F8 提问"
+
+msgid "PAD_SEND"
+msgstr "A 提问"
+
+msgid "PAD_CLOSE"
+msgstr "B 返回"
+
+msgid "PAD_BODY_TOOLS"
+msgstr "身体部件　↑↓ 翻页　← 撤销　→ 重做"
+
+msgid "PAD_IME"
+msgstr "切到豆包输入法。按住 F8 说话，松开后检查文字，按 A 提问。\n没出现文字？点「离线识别」再说一次。"
+
+msgid "PAD_EXPERIMENT"
+msgstr "点「记录再游」，推左摇杆游五秒，再按十字键 ↑ 比一比。能量变了多少？"
+
+msgid "PAD_EDITOR_TIP"
+msgstr "选好部件后按 F4 看科普卡。十字键上下翻页，左撤销，右重做。右摇杆移动指针，A 点击。"
+
+msgid "GUIDE_IME"
+msgstr "切到豆包输入法。按住 F8说话，松开后检查文字，按回车或 A 提问。\n没出现文字？按住右 Alt 说，或点下方的离线识别。"
+
+msgid "GUIDE_OFFLINE"
+msgstr "离线识别"
+
+msgid "GUIDE_SPEED"
+msgstr "回答语速  {0:0.##} 倍"
+
+msgid "LESSON_TRAILER"
+msgstr "观看探险短片　2 分 30 秒"
+
+msgid "LESSON_FILM_PAUSE"
+msgstr "暂停"
+
+msgid "LESSON_FILM_RESUME"
+msgstr "继续播放"
+
+msgid "LESSON_FILM_EXIT"
+msgstr "回到首页"
+
+msgid "LESSON_FILM_ERROR"
+msgstr "短片没能打开。你也可以直接开始探险。"
+
+msgid "AT_CURSOR"
+msgstr "指针下有什么？"
+
+msgid "NOTHING_HERE"
+msgstr "这里没发现东西"
+
+msgid "NOTICE_BINDING_OUT_OF_ATP"
+msgstr "能量用完了，暂时不能和同伴连在一起。"
+
+msgid "NOTICE_DAMAGED_BY_NO_ATP"
+msgstr "能量用完了！快找白色的糖云。"
+
+msgid "NOTICE_ENGULFING_OUT_OF_ATP"
+msgstr "能量不够，已经停止吞噬。"
+
+msgid "NOTICE_ENGULF_DAMAGE_FROM_TOXIN"
+msgstr "刚吃下的东西有毒，试试别的食物。"
+
+msgid "NOTICE_ENGULF_MISSING_ENZYME"
+msgstr "缺少{0}，消化不了它。"
+
+msgid "NOTICE_ENGULF_SIZE_TOO_SMALL"
+msgstr "这个太大了，找个小一点的吧。"
+
+msgid "NOTICE_ENGULF_STORAGE_FULL"
+msgstr "装满了！等消化完再吃吧。"
+
+msgid "NOTICE_HIT_BY_ATP_TOXIN"
+msgstr "中毒了，制造能量变慢了。"
+
+msgid "NOTICE_HIT_BY_BASE_MOVEMENT_TOXIN"
+msgstr "中毒了，暂时游不快。"
+
+msgid "NOTICE_HYDROGEN_SULFIDE_DAMAGE"
+msgstr "快游出黄色的云！这里的硫化氢会伤到你。"
+
+msgid "NOTICE_RADIATION_DAMAGE"
+msgstr "这里的辐射太强了，快游远点。"
+
+msgid "NOTICE_READY_TO_EDIT"
+msgstr "能分裂了！点右下角闪光的按钮。"
+
+msgid "NOTICE_NOT_ENOUGH_MUCILAGE"
+msgstr "黏液不够，暂时没法打开保护层。"
+
+msgid "PAUSE_PROMPT"
+msgstr "[center]按 [thrive:input]g_pause[/thrive:input] 继续探险[/center]"
+
+msgid "ENGULF_NO_ATP_DAMAGE_MESSAGE"
+msgstr "能量不够了，先停下吞噬吧。"
+
+msgid "PLAYER_DIED"
+msgstr "这个细胞没能活下来"
+
+msgid "ATP"
+msgstr "能量 ATP"
+
+msgid "ATP_BALANCE"
+msgstr "能量收支"
+
+msgid "ATP_BALANCE_TOOLTIP"
+msgstr "看看细胞能制造多少 ATP，又要用掉多少。制造的多，才有能量剩下来。"
+
+msgid "AUTO_EVO_RESULTS_GLOBAL_TITLE"
+msgstr "整个世界的变化"
+
+msgid "AUTO_EVO_RESULTS_PATCH_TITLE"
+msgstr "这里的变化"
+
+msgid "BEGIN_THRIVING"
+msgstr "出发，学游泳"
+
+msgid "CHEMORECEPTOR_DESCRIPTION"
+msgstr "它能察觉周围某些物质的变化，帮细胞找到食物。"
+
+msgid "CHEMOSYNTHESIZING_PROTEINS_DESCRIPTION"
+msgstr "还记得黑暗的海底热泉吗？有了这种蛋白质，细胞就能利用硫化氢提供的能量来制造糖，不需要阳光。"
+
+msgid "COMPOUNDS"
+msgstr "物质"
+
+msgid "COMPOUNDS_COLON"
+msgstr "水中物质"
+
+msgid "CYTOPLASM_DESCRIPTION"
+msgstr "细胞里有像果冻一样的物质，叫细胞质。许多化学反应都在这里发生。"
+
+msgid "CYTOPLASM_PROCESSES_DESCRIPTION"
+msgstr "在这里，葡萄糖可以被分解，给细胞提供能量。"
+
+msgid "EDITOR"
+msgstr "编辑器"
+
+msgid "EDITOR_BUTTON_TOOLTIP"
+msgstr "准备好分裂了！点这里，试试下一代可以有什么变化。"
+
+msgid "EDITOR_TUTORIAL_EARLY_GOAL"
+msgstr "你的细胞又分裂了！\n\n这次，找一个食物充足的地方。先看看能量够不够，再考虑添加细胞核。\n\n点[b]下一步[/b]看地图。"
+
+msgid "EDITOR_TUTORIAL_EDITOR_TEXT"
+msgstr "[b]下一代会有什么不同？[/b]\n\n先看看报告。同一种生物里，有的个体更适合这里，能留下更多后代。很多代以后，它们的特点就可能更常见。这叫[b]自然选择[/b]。\n\n游戏让你亲手试一试变化。真实的细胞不能自己挑选变化。\n\n点右下角的[b]下一步[/b]。"
+
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_BINDING_AGENTS"
+msgstr "[b]聚合器[/b]能让同一种细胞连在一起。游戏里，这是走向多细胞生活的一步。\n\n看看能量有没有剩余。如果已经解锁聚合器，放一个试试。"
+
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_NUCLEUS"
+msgstr "[b]细胞核[/b]里保存着大部分遗传信息，就像保存着身体的说明书。许多微生物没有细胞核也能生活。\n\n在游戏里，试着放一个细胞核，看看能量还够不够。也可以点撤销。"
+
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_SPECIALIZATION"
+msgstr "有的细胞特别擅长做一件事，这叫[b]特化[/b]。\n\n找出你用得最多的一种部件，再放一个，看看特化的数字怎样变。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_ACTOMYOSIN"
+msgstr "身体变大，转弯变难了。试试让一些细胞帮忙运动。\n\n选一种细胞，在细胞编辑器里加上[b]肌动球蛋白[/b]。它能帮助身体运动。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_BODY_PLAN_LAYOUT"
+msgstr "这里能看到身体长成后的样子。先用自动排列，找一找哪些细胞挨在一起。手动调整时，记得让细胞连在一起。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_CELL_CAVITY"
+msgstr "看看细胞围出的空隙。试试调整细胞的位置，观察身体的形状怎样改变。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_CELL_DUPLICATION"
+msgstr "先在左边选一种细胞，点[b]复制[/b]，给新的一种起个不同的名字，点确认。\n\n选中新的一种，点编辑。你想让它负责什么工作？"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_CELL_EDITOR"
+msgstr "在这里改一种细胞，身体里所有同类细胞都会跟着变。\n\n放一个部件，再回去看看哪些细胞变了。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_INTRO"
+msgstr "来搭一个由许多细胞组成的身体。先从左边选一种细胞，再点中间紧挨着身体的空格，加上一个细胞。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_SPECIALIZATION"
+msgstr "相同的细胞挨在一起，做同一种工作会更拿手。把两个同类细胞放在一起，找找绿色箭头。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_MACROSCOPIC_REQUIREMENTS"
+msgstr "要长成肉眼就能看见的生物，还缺什么呢？点右下方的要求按钮，看看哪些已经做到了。"
+
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_SPECIALIZATION_TIPS"
+msgstr "想一想，哪些细胞负责游动，哪些负责消化？试着把工作相同的细胞放在一起，看看绿色箭头。"
+
+msgid "EXTINCTION_BOX_TEXT"
+msgstr "这个物种没有留下后代，叫作灭绝。其他生物还在继续生活。\n\n回想一下，最后遇到的困难是什么？下次可以换个办法试试。"
+
+msgid "FINISH_EDITING_AND_RETURN_TO_ENVIRONMENT"
+msgstr "完成，回到水里"
+
+msgid "FLAGELLUM_DESCRIPTION"
+msgstr "一根能帮细胞游动的细丝。把它装在后面，就能把细胞向前推。动起来要用能量。"
+
+msgid "HEALTH"
+msgstr "生命上限"
+
+msgid "HELP"
+msgstr "怎么玩"
+
+msgid "HYDROGENASE_DESCRIPTION"
+msgstr "在游戏里，它能帮助细胞在没有氧气时分解糖，获得能量。"
+
+msgid "LESSON_BACK"
+msgstr "返回上一步"
+
+msgid "LESSON_BEGIN"
+msgstr "从生命起源开始"
+
+msgid "LESSON_CELL"
+msgstr "小小的细胞"
+
+msgid "LESSON_CELL_BODY"
+msgstr "有些生物小到整个身体只有一个细胞。细胞外面有一层薄薄的膜，像一扇能让某些物质进出的门。\n\n游戏从生命已经出现的时候开始。你的小细胞能吸收水里的葡萄糖，用它来获得能量。"
+
+msgid "LESSON_CELL_PROMPT"
+msgstr "先找到糖，再找长身体的材料。准备好了吗？"
+
+msgid "LESSON_CHEMICAL"
+msgstr "热泉带来的物质"
+
+msgid "LESSON_COMPARE"
+msgstr "观察挑战    和上一代比，游动时能量够用吗？"
+
+msgid "LESSON_CORRECT"
+msgstr "你找到了线索！"
+
+msgid "LESSON_DIVE"
+msgstr "潜到海底，找一条线索"
+
+msgid "LESSON_DIVIDE"
+msgstr "第 4 步    点右下角亮起的按钮，看看下一代"
+
+msgid "LESSON_EVIDENCE"
+msgstr "这是一种猜想。第一批生命究竟怎样出现，仍是个谜。"
+
+msgid "LESSON_EXPLAIN"
+msgstr "有些微生物能利用热泉带来的物质。它们让这些物质发生变化，从中获得能量。这个过程叫化学反应。\n\n所以，有科学家猜想，早期生命可能出现在海底热泉附近。"
+
+msgid "LESSON_GOAL"
+msgstr "今天的挑战    看看一个细胞怎样变成两个。"
+
+msgid "LESSON_GROW"
+msgstr "第 3 步    找橙色的氨和紫色的磷酸盐"
+
+msgid "LESSON_HOME"
+msgstr "THRIVE    /    微观世界探险"
+
+msgid "LESSON_INVITATION"
+msgstr "把一滴海水放到显微镜下，你猜能看见什么？\n\n变成一颗小细胞，游进远古的海洋吧！"
+
+msgid "LESSON_COOL"
+msgstr "海水钻进岩缝"
+
+msgid "LESSON_HEAT"
+msgstr "岩石加热海水"
+
+msgid "LESSON_PLUME"
+msgstr "热水带出矿物质"
+
+msgid "LESSON_LOAD"
+msgstr "读取存档，继续探险"
+
+msgid "LESSON_LOOK"
+msgstr "把镜头拉近，看看细胞"
+
+msgid "LESSON_MOVE"
+msgstr "第 1 步    跟着细胞旁的提示，向四个方向游动"
+
+msgid "LESSON_OCEAN"
+msgstr "很久很久以前"
+
+msgid "LESSON_OCEAN_BODY"
+msgstr "几十亿年前，地球上还没有树木、恐龙和人。地球慢慢冷却，水汇成了海洋。\n\n水里有许多看不见的小颗粒。有些碰到一起，能变成新的物质。"
+
+msgid "LESSON_OCEAN_PROMPT"
+msgstr "最早的生命从哪里来？科学家还在寻找答案。"
+
+msgid "LESSON_ONE"
+msgstr "01    /    回到远古"
+
+msgid "LESSON_PLAY"
+msgstr "变成一颗小细胞"
+
+msgid "LESSON_QUESTION"
+msgstr "猜一猜，住在这里的微生物能从哪里获得能量？"
+
+msgid "LESSON_QUIT"
+msgstr "退出游戏"
+
+msgid "LESSON_SUGAR"
+msgstr "第 2 步    游进白色的糖云，观察葡萄糖的变化"
+
+msgid "LESSON_SUN"
+msgstr "照到海底的阳光"
+
+msgid "LESSON_THREE"
+msgstr "03    /    显微镜下"
+
+msgid "LESSON_TITLE"
+msgstr "一滴水里的生命"
+
+msgid "LESSON_TRY"
+msgstr "这里没有阳光呀"
+
+msgid "LESSON_TWO"
+msgstr "02    /    海底的线索"
+
+msgid "LESSON_VENT"
+msgstr "黑暗里的热泉"
+
+msgid "LESSON_VENT_BODY"
+msgstr "阳光照不到深深的海底。海水钻进岩石的裂缝，被加热后又喷出来，带出了许多物质。这里叫海底热泉。\n\n今天，热泉附近也生活着许多微小的生物。"
+
+msgid "LOAD_GAME"
+msgstr "打开存档"
+
+msgid "MICROBE_STAGE_BECOME_MULTICELLULAR_TEXT"
+msgstr "好几个细胞连在了一起！它们可以分工合作，组成一个身体。\n\n点[b]成为多细胞[/b]，看看会发生什么。"
+
+msgid "MICROBE_STAGE_COLLECT_SEARCH_TEXT"
+msgstr "向前游，找找[b]白色的糖云[/b]。看到指路线，就跟着它游。\n\n在糖云里停一停，细胞会自动吸收葡萄糖。"
+
+msgid "MICROBE_STAGE_COLLECT_TEXT"
+msgstr "沿着线游进[b]白色的糖云[/b]，停一停。\n\n葡萄糖会穿过细胞膜进入细胞。看看葡萄糖那一栏有什么变化。"
+
+msgid "MICROBE_STAGE_CONTROL_TEXT"
+msgstr "看细胞旁边的按键。每个键按住几秒，四个方向都试一试。\n\n移动鼠标，看看细胞怎样转身。"
+
+msgid "MICROBE_STAGE_CONTROL_TEXT_CONTROLLER"
+msgstr "推左摇杆游动，推右摇杆转身。朝四个方向各游几秒。"
+
+msgid "MICROBE_STAGE_HEALTH_TEXT"
+msgstr "细胞用糖来制造[b]ATP[/b]。它像小电池，给细胞的活动提供能量。\n\n能量用光了，生命值会下降。快找一团白色的糖云补充食物吧！"
+
+msgid "MICROBE_STAGE_INITIAL"
+msgstr "[b]找到画面中间的小细胞了吗？[/b]\n\n它的整个身体只有一个细胞。游动、长大，都要用到能量。\n\n第一步，先学会游泳。等一会儿，按细胞旁边出现的按键，试着向四个方向游。\n\n[b]想一想[/b]　这么小的细胞，没有嘴巴，怎样才能吃到糖呢？"
+
+msgid "MICROBE_STAGE_ORGANELLE_DIVISION"
+msgstr "一个细胞要变成两个，得先把里面的小部件各准备两份。\n\n仔细看，哪些部件已经成双了？多收集材料能让这个过程更快。"
+
+msgid "MUTATION_POINTS"
+msgstr "变化点数"
+
+msgid "NUCLEUS_DESCRIPTION"
+msgstr "细胞核里保存着大部分遗传信息。游戏里，加上它能解锁新部件，但也会用掉很多能量。"
+
+msgid "PATCH_MAP"
+msgstr "家园地图"
+
+msgid "PAUSED"
+msgstr "已暂停"
+
+msgid "POPULATION_CAPITAL"
+msgstr "同类数量"
+
+msgid "REPORT"
+msgstr "观察报告"
+
+msgid "RESUME"
+msgstr "接着玩"
+
+msgid "RETURN_TO_MENU"
+msgstr "回到首页"
+
+msgid "SAVE_GAME"
+msgstr "保存进度"
+
+msgid "SUICIDE_BUTTON_TOOLTIP"
+msgstr "放弃这个细胞，会减少同类数量"
+
+msgid "TUTORIAL"
+msgstr "探险提示"
+
+msgid "TUTORIAL_MICROBE_EDITOR_ATP_BALANCE_INTRO"
+msgstr "[b]能量够用吗？[/b]\n\n找到 ATP 能量表。比较一下，制造的比用掉的多吗？\n\n游动也要用能量。如果不够，试着加一块能分解糖的细胞质。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_AUTO-EVO_PREDICTION"
+msgstr "电脑在猜，经过许多代后，这种生物会变多还是变少。\n\n点这个面板里的[b]问号[/b]，找找它这样猜的理由。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_CELL_TEXT"
+msgstr "细胞里面有许多分工不同的小部件，其中一些叫[b]细胞器[/b]。\n\n先从左边选[b]细胞质[/b]，再点紧挨着细胞的空格，放一块试试。看看能量表变了没有。\n\n按 [thrive:input]e_rotate_left[/thrive:input] 或 [thrive:input]e_rotate_right[/thrive:input] 可以转动部件。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_CHEMORECEPTOR"
+msgstr "没有眼睛，怎么找糖？[b]化学感受器[/b]能帮助细胞察觉附近的物质。\n\n放一个试试。回到水中，看看有没有指路线。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_COMPOUND_BALANCES"
+msgstr "这张表记录细胞用了什么、又做出了什么。\n\n先找葡萄糖。用掉的比做出来的多，就得从水里补充糖。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_DIGESTION_STAT"
+msgstr "吞进去的食物，还要分成小块才能利用。这叫[b]消化[/b]。\n\n不同的酶能帮忙分解不同的食物。把鼠标停在消化效率上，看看哪种食物容易消化。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_ENDING_TEXT"
+msgstr "准备回到水里啦！看看新细胞和原来有什么不同。\n\n水里的糖会一代代减少。下次，试着找找别的能量来源。\n\n点左下角的名字，还能给你的生物起名。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_FLAGELLUM"
+msgstr "[b]鞭毛[/b]像一条小尾巴，能推着细胞游动。\n\n装上它，看看速度和能量消耗怎么变。游得快，也要吃得够！"
+
+msgid "TUTORIAL_MICROBE_EDITOR_FOOD_CHAIN"
+msgstr "谁吃谁？从一种食物开始，看看谁吃它、又有谁吃掉了它的食客。这些联系能连成一条[b]食物链[/b]。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_MIGRATION"
+msgstr "把一部分同伴送去新地方生活，这叫[b]迁徙[/b]。\n\n点[b]迁徙管理器[/b]，先选出发地，再选目的地。记得检查新家的温度和食物。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_MODIFY_ORGANELLE"
+msgstr "有些部件能调整。右键点这个部件，选[b]修改[/b]，试着改一项功能。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_NEGATIVE_ATP_BALANCE"
+msgstr "能量快不够用了！细胞用掉的 ATP 比制造的多。\n\n点撤销，或去掉一个耗能的部件。再看看能量表。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_NO_CHANGES_MADE"
+msgstr "这一次细胞还没有变化。离开后，要等到下次分裂才能再改。\n\n想比较两代有什么不同？可以先试着只改一个地方。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_OPEN_TOLERANCES"
+msgstr "水太热或压力太大，细胞都可能受不了。\n\n点左边的[b]耐受性[/b]，看看它适合在哪里生活。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_PATCH_TEXT"
+msgstr "地图上的每个图标都是一个可能的家。点一个图标，看看右边写了什么。\n\n这里比原来的家更暖吗？有没有阳光和食物？先观察，不用急着搬家。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_REMOVE_ORGANELLE_TEXT"
+msgstr "想回到上一步吗？点[b]撤销[/b]，看看刚才放的部件发生了什么。\n\n以后也可以右键点一个部件，选删除。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_SELECT_ORGANELLE_TEXT"
+msgstr "把鼠标停在部件上，看看它能做什么。部件越多，长身体需要的材料也越多。\n\n现在点撤销旁边的[b]重做[/b]，把刚才那一步做回来。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_STAY_SMALL"
+msgstr "大有大的好处，小也有小的好处。小细胞通常需要的材料少，更容易凑够分裂的材料。\n\n试着每次只改一个地方，看看结果。"
+
+msgid "TUTORIAL_MICROBE_EDITOR_TOLERANCES_TAB"
+msgstr "滑块表示细胞能适应的环境。红色表示这里不太适合它。\n\n试着调一调温度范围，看看能不能让现在的水温落到合适的范围里。"
+
+msgid "TUTORIAL_MICROBE_STAGE_EDITOR_BUTTON_TUTORIAL"
+msgstr "材料够了！一个细胞就要分成两个了。\n\n点右下角[b]闪光的按钮[/b]，进入编辑器，看看下一代能有什么变化。"
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFED_TEXT"
+msgstr "一个大细胞把你包住了！试着往外游。生命条上能看到它消化食物的进度。\n\n这次没逃出来也没关系。下次看到大细胞，早点转弯。"
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_FULL_TEXT"
+msgstr "小细胞装满了。等它消化完一些食物，再去吞下一块吧。"
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_SEARCH_TEXT"
+msgstr "找一小块比你小的食物。按 [thrive:input]g_toggle_engulf[/thrive:input]，游过去把它包住。这就是[b]吞噬[/b]。\n\n吞进去后，再按一次关掉。"
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_TEXT"
+msgstr "按 [thrive:input]g_toggle_engulf[/thrive:input] 开始[b]吞噬[/b]。沿着线游过去，把比你小的食物整个包住。\n\n吞进去后，再按一次关掉，省点能量。"
+
+msgid "TUTORIAL_MICROBE_STAGE_ENVIRONMENT_PANEL"
+msgstr "看看左边的环境面板。这里有阳光吗？\n\n有些细胞能借助光来制造糖，这叫[b]光合作用[/b]。黑暗的海底就不适合它们。"
+
+msgid "TUTORIAL_MICROBE_STAGE_HELP_MENU_AND_ZOOM"
+msgstr "点左下角的问号找帮助。用 [thrive:input]g_zoom_out[/thrive:input] 把镜头拉远，可以看到更远的地方。"
+
+msgid "TUTORIAL_MICROBE_STAGE_LEAVE_COLONY_TEXT"
+msgstr "材料够了，但你还连着其他细胞。按 [thrive:input]g_unbind_all[/thrive:input] 离开细胞群，就能单独分裂了。"
+
+msgid "TUTORIAL_MICROBE_STAGE_MEMBER_DIED"
+msgstr "一个同伴没能活下来。看看附近有什么，是食物不够，还是有大细胞在追赶？"
+
+msgid "TUTORIAL_MICROBE_STAGE_OPEN_PROCESS_PANEL"
+msgstr "想看糖是怎么被用掉的吗？点左下角亮起来的按钮，打开[b]代谢面板[/b]。"
+
+msgid "TUTORIAL_MICROBE_STAGE_PAUSING"
+msgstr "来不及看？点左下角第二个按钮，让时间暂停。看清楚周围的细胞后，再点一次继续。"
+
+msgid "TUTORIAL_MICROBE_STAGE_PROCESS_PANEL"
+msgstr "细胞不停地把一些物质变成另一些物质，这叫[b]代谢[/b]。\n\n找到制造 ATP 的那一行。数字变红时，看看缺了哪种材料。补充后再观察一次。"
+
+msgid "TUTORIAL_MICROBE_STAGE_REPRODUCE_TEXT"
+msgstr "糖能提供能量。长身体还需要别的材料。\n\n去找[b]橙色的氨[/b]和[b]紫色的磷酸盐[/b]。游进去就能收集。\n\n看看右下角，两条进度条都变白时，细胞就能分裂了。"
+
+msgid "TUTORIAL_MICROBE_STAGE_RESOURCE_SPLIT"
+msgstr "找找身旁和你相像的细胞。你们由同一个细胞分裂而来，分到了原来存下的材料。\n\n现在有两个细胞需要食物了。附近的糖够用吗？"
+
+msgid "TUTORIAL_MICROBE_STAGE_UNBIND_TEXT"
+msgstr "点一个同伴，让它离开细胞群。想自己离开，就点自己的细胞，或按 [thrive:input]g_unbind_all[/thrive:input]。"
+
+msgid "TUTORIAL_MULTICELLULAR_STAGE_WELCOME"
+msgstr "以前，一个细胞就是一个身体。现在，许多细胞一起组成了一个身体！\n\n游动一下，看看它们是怎么一起行动的。"

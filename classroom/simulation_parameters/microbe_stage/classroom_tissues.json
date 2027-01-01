@@ -1,0 +1,252 @@
+﻿{
+  "tissueHead": {
+    "MPCost": 26,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Lysosome.tscn"
+    },
+    "Name": "TISSUE_HEAD",
+    "Description": "CARD_TISSUE_HEAD",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueHead.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 2
+  },
+  "tissueEye": {
+    "MPCost": 20,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/BioluminescentVacuole.tscn"
+    },
+    "Name": "TISSUE_EYE",
+    "Description": "CARD_TISSUE_EYE",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueEye.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 3
+  },
+  "tissueFin": {
+    "MPCost": 20,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Chromatophore.tscn"
+    },
+    "Name": "TISSUE_FIN",
+    "Description": "CARD_TISSUE_FIN",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueFin.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 4
+  },
+  "tissueTail": {
+    "MPCost": 26,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Metabolosome.tscn"
+    },
+    "Name": "TISSUE_TAIL",
+    "Description": "CARD_TISSUE_TAIL",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueTail.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 5
+  },
+  "tissueLeg": {
+    "MPCost": 28,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Nitrogenase.tscn"
+    },
+    "Name": "TISSUE_LEG",
+    "Description": "CARD_TISSUE_LEG",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueLeg.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 6
+  },
+  "tissueArm": {
+    "MPCost": 26,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Rusticyanin.tscn"
+    },
+    "Name": "TISSUE_ARM",
+    "Description": "CARD_TISSUE_ARM",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueArm.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 7
+  },
+  "tissueTentacle": {
+    "MPCost": 22,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Vacuole.tscn"
+    },
+    "Name": "TISSUE_TENTACLE",
+    "Description": "CARD_TISSUE_TENTACLE",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueTentacle.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 8
+  },
+  "tissueGill": {
+    "MPCost": 20,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/OxytoxyProteins.tscn"
+    },
+    "Name": "TISSUE_GILL",
+    "Description": "CARD_TISSUE_GILL",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueGill.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 9
+  },
+  "tissueLongTail": {
+    "MPCost": 24,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn"
+    },
+    "Name": "TISSUE_LONGTAIL",
+    "Description": "CARD_TISSUE_LONGTAIL",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueLongTail.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 10
+  },
+  "tissueJaw": {
+    "MPCost": 24,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Unique": true,
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Thermosynthase.tscn"
+    },
+    "Name": "TISSUE_JAW",
+    "Description": "CARD_TISSUE_JAW",
+    "IconPath": "res://assets/textures/gui/bevel/parts/TissueJaw.svg",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 11
+  }
+}
